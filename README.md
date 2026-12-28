@@ -1,5 +1,7 @@
 # LeadMap
 
+No ar em https://leadmap-alpha.vercel.app. Cada envio para a `main` publica sozinho.
+
 Busca de empresas e CRM para quem vende sites. Roda na Vercel, com banco Postgres no Supabase.
 
 ## Como os leads andam
