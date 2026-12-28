@@ -1,0 +1,35 @@
+{
+  "name": "leadmap",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "LeadMap: busca de leads e CRM",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "start": "node --env-file=.env src/server.ts",
+    "dev": "node --watch --env-file=.env src/server.ts",
+    "build": "node scripts/montar.mjs",
+    "check": "tsc --noEmit",
+    "test": "node --test \"testes/*.test.ts\"",
+    "acesso": "node scripts/acesso.mjs",
+    "icones": "node scripts/icones.mjs"
+  },
+  "dependencies": {
+    "@fastify/static": "^11.0.0",
+    "@vercel/functions": "^4.0.8",
+    "esbuild": "^0.28.2",
+    "fastify": "^5.12.10",
+    "leaflet": "^1.9.4",
+    "pg": "^8.23.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.4",
+    "@phosphor-icons/core": "^2.1.1",
+    "@types/node": "^26.6.12",
+    "@types/pg": "^8.23.1",
+    "typescript": "^7.1.2"
+  }
+}
